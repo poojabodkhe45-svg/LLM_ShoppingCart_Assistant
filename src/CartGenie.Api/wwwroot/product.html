@@ -1,0 +1,74 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product — Cart Genie</title>
+  <link rel="icon" href="/images/products/placeholder.svg" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="/index.html"><img src="/images/logo.png" alt="Cart Genie Logo" class="brand-logo-img" /></a>
+      <nav class="nav-links">
+        <a href="/index.html">Home</a>
+        <a href="/products.html" class="active">Shop</a>
+        <a href="/cart.html">Cart</a>
+        <a href="/orders.html">Orders</a>
+        <a href="/admin.html">Admin</a>
+      </nav>
+      <form class="nav-search" data-nav-search-form>
+        <input type="search" placeholder="Search products" aria-label="Search products" />
+      </form>
+      <a class="nav-cart" href="/cart.html">
+        Cart <span class="nav-cart-badge" data-cart-badge style="display:none">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="container section" id="pdp-root">
+    <div class="pdp-grid">
+      <div class="pdp-media" id="pdp-media"></div>
+      <div>
+        <div class="pdp-category" id="pdp-category"></div>
+        <h1 class="pdp-title" id="pdp-title"></h1>
+        <div class="pdp-brand" id="pdp-brand"></div>
+        <div id="pdp-rating" style="margin-bottom: 14px; font-size: 14px; color: var(--text-muted);"></div>
+
+        <div class="pdp-price-row">
+          <span class="pdp-price" id="pdp-price"></span>
+          <span class="pdp-stock" id="pdp-stock"></span>
+        </div>
+
+        <p class="pdp-desc" id="pdp-desc"></p>
+
+        <ul class="feature-list" id="pdp-features"></ul>
+
+        <div class="pdp-actions">
+          <div class="qty-stepper">
+            <button id="pdp-qty-minus" aria-label="Decrease quantity">−</button>
+            <input type="text" id="pdp-qty-input" value="1" readonly />
+            <button id="pdp-qty-plus" aria-label="Increase quantity">+</button>
+          </div>
+          <button class="btn btn-primary" id="pdp-add-btn" style="flex:1">Add to cart</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="related-section">
+      <div class="section-head"><h2>Related products</h2></div>
+      <div class="product-grid" id="related-grid"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Cart Genie — an AI-powered ecommerce demo. Not a real store.</div>
+  </footer>
+
+  <div id="ai-widget-root"></div>
+
+  <script type="module" src="/js/pdp.js"></script>
+</body>
+</html>

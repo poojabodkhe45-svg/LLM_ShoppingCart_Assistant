@@ -1,0 +1,86 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart Genie — shop by describing what you need</title>
+  <link rel="icon" href="/images/products/placeholder.svg" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="/index.html"><img src="/images/logo.png" alt="Cart Genie Logo" class="brand-logo-img" /></a>
+      <nav class="nav-links">
+        <a href="/index.html" class="active">Home</a>
+        <a href="/products.html">Shop</a>
+        <a href="/cart.html">Cart</a>
+        <a href="/orders.html">Orders</a>
+        <a href="/admin.html">Admin</a>
+      </nav>
+      <form class="nav-search" data-nav-search-form>
+        <input type="search" placeholder="Search products" aria-label="Search products" />
+      </form>
+      <a class="nav-cart" href="/cart.html">
+        Cart <span class="nav-cart-badge" data-cart-badge style="display:none">0</span>
+      </a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="hero-eyebrow">AI shopping assistant</span>
+        <h1>Don't search the catalog.<br /><em>Just tell the genie what you need.</em></h1>
+        <p class="lede">
+          Describe what you're setting up — a conference room, a gaming rig, a home office —
+          and Cart Genie assembles a complete, editable shopping list with a reason for every item.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-primary" data-hero-prompt="Setup a new office conference room">Try: setup a conference room</button>
+          <a class="btn btn-outline" href="/products.html" style="color:#fff; border-color: rgba(255,255,255,0.3)">Browse catalog</a>
+        </div>
+      </div>
+      <div class="hero-panel">
+        <div class="hero-panel-label">Try asking the genie</div>
+        <button class="hero-prompt-chip" data-hero-prompt="Build a high-end gaming setup">Build a high-end gaming setup</button>
+        <button class="hero-prompt-chip" data-hero-prompt="Setup a work from home office">Setup a work from home office</button>
+        <button class="hero-prompt-chip" data-hero-prompt="Build a startup office for 20 employees">Build a startup office for 20 employees</button>
+        <button class="hero-prompt-chip" data-hero-prompt="Setup a podcast recording studio">Setup a podcast recording studio</button>
+      </div>
+    </div>
+  </section>
+
+  <main class="container">
+    <section class="section">
+      <div class="section-head"><h2>Shop by category</h2></div>
+      <div class="category-row" id="category-row"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Featured products</h2>
+        <a class="view-all" href="/products.html">View all →</a>
+      </div>
+      <div class="product-grid" id="featured-grid"></div>
+    </section>
+
+    <section class="section">
+      <div class="section-head">
+        <h2>Trending now</h2>
+        <a class="view-all" href="/products.html?sortBy=newest">View all →</a>
+      </div>
+      <div class="product-grid" id="trending-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Cart Genie — an AI-powered ecommerce demo. Not a real store.</div>
+  </footer>
+
+  <div id="ai-widget-root"></div>
+
+  <script type="module" src="/js/home.js"></script>
+</body>
+</html>

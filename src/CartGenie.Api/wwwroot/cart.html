@@ -1,0 +1,47 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Your cart — Cart Genie</title>
+  <link rel="icon" href="/images/products/placeholder.svg" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="/index.html"><img src="/images/logo.png" alt="Cart Genie Logo" class="brand-logo-img" /></a>
+      <nav class="nav-links">
+        <a href="/index.html">Home</a>
+        <a href="/products.html">Shop</a>
+        <a href="/cart.html" class="active">Cart</a>
+        <a href="/orders.html">Orders</a>
+        <a href="/admin.html">Admin</a>
+      </nav>
+      <form class="nav-search" data-nav-search-form>
+        <input type="search" placeholder="Search products" aria-label="Search products" />
+      </form>
+      <a class="nav-cart" href="/cart.html">
+        Cart <span class="nav-cart-badge" data-cart-badge style="display:none">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="container section">
+    <h1 style="font-size: 26px; margin-bottom: 22px;">Your cart</h1>
+    <div class="cart-layout">
+      <div id="cart-items"></div>
+      <aside class="summary-card" id="cart-summary"></aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Cart Genie — an AI-powered ecommerce demo. Not a real store.</div>
+  </footer>
+
+  <div id="ai-widget-root"></div>
+
+  <script type="module" src="/js/cart.js"></script>
+</body>
+</html>

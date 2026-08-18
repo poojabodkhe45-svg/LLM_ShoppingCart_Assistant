@@ -1,0 +1,64 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shop — Cart Genie</title>
+  <link rel="icon" href="/images/products/placeholder.svg" />
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-row">
+      <a class="brand" href="/index.html"><img src="/images/logo.png" alt="Cart Genie Logo" class="brand-logo-img" /></a>
+      <nav class="nav-links">
+        <a href="/index.html">Home</a>
+        <a href="/products.html" class="active">Shop</a>
+        <a href="/cart.html">Cart</a>
+        <a href="/orders.html">Orders</a>
+        <a href="/admin.html">Admin</a>
+      </nav>
+      <form class="nav-search" data-nav-search-form>
+        <input type="search" placeholder="Search products" aria-label="Search products" id="plp-search-input" />
+      </form>
+      <a class="nav-cart" href="/cart.html">
+        Cart <span class="nav-cart-badge" data-cart-badge style="display:none">0</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="container section">
+    <div class="plp-toolbar">
+      <div>
+        <h2 style="font-size: 22px; margin-bottom: 4px;">Shop the catalog</h2>
+        <span class="result-count" id="result-count"></span>
+      </div>
+      <select id="sort-select" aria-label="Sort products">
+        <option value="relevance">Best match</option>
+        <option value="rating">Top rated</option>
+        <option value="price_asc">Price: low to high</option>
+        <option value="price_desc">Price: high to low</option>
+        <option value="newest">Newest</option>
+        <option value="name">Name (A–Z)</option>
+      </select>
+    </div>
+
+    <div class="plp-layout">
+      <aside class="filter-panel" id="filter-panel"></aside>
+      <div>
+        <div class="product-grid" id="plp-grid"></div>
+        <div class="pagination" id="pagination"></div>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">Cart Genie — an AI-powered ecommerce demo. Not a real store.</div>
+  </footer>
+
+  <div id="ai-widget-root"></div>
+
+  <script type="module" src="/js/plp.js"></script>
+</body>
+</html>

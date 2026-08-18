@@ -1,0 +1,36 @@
+## .NET
+bin/
+obj/
+*.user
+*.suo
+.vs/
+*.dbmdl
+*.dbproj.schemaview
+
+## Visual Studio
+.vs/
+*.userprefs
+
+## NuGet
+*.nupkg
+**/packages/*
+!**/packages/build/
+
+## Test results
+TestResults/
+[Tt]est[Rr]esult*/
+
+## Node (only relevant if you recompile the TypeScript frontend)
+node_modules/
+
+## Local secrets - never commit a real OpenAI key
+appsettings.Local.json
+*.secrets.json
+
+## OS junk
+.DS_Store
+Thumbs.db
+
+## LocalDB files if they ever land in the repo folder
+*.mdf
+*.ldf
